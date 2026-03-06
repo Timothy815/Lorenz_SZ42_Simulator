@@ -4,7 +4,6 @@ import { LorenzMachine } from './services/lorenzService';
 import { INITIAL_WHEELS } from './constants';
 import { WheelConfig } from './types';
 import WheelControl from './components/WheelControl';
-import GeminiChat from './components/GeminiChat';
 
 // Instantiate logic outside component to persist simulated state if needed,
 // but inside component is better for React reactivity. 
@@ -282,9 +281,6 @@ const App: React.FC = () => {
           </div>
         )}
       </main>
-
-      {/* Floating Chat */}
-      <GeminiChat />
 
     </div>
   );
